@@ -11991,8 +11991,8 @@
           "toplam_kg": 8023.200000000001
         }
       ],
-      "mixer_emp_gunduz": 0,
-      "mixer_emp_gece": 0
+      "mixer_emp_gunduz": 13,
+      "mixer_emp_gece": 2
     }
   }
 }

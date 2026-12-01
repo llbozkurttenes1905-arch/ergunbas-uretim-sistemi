@@ -11962,7 +11962,7 @@
       "mixer": [
         {
           "makine": "Mixer 1",
-          "recipe": "Seren(FENOL)",
+          "recipe": "SEREN(FENOL2)",
           "batch_kg": 298.75,
           "gunduz_sarj": 21,
           "gece_sarj": 0,
@@ -11981,7 +11981,7 @@
           "toplam_kg": 3995.9999999999995
         },
         {
-          "makine": "Mixer 1",
+          "makine": "Mixer 2",
           "recipe": "Levha Renkli (ÇAPAK)",
           "batch_kg": 334.3,
           "gunduz_sarj": 24,

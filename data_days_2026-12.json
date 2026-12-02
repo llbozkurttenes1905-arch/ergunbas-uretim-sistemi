@@ -1,0 +1,21 @@
+{
+  "days": {
+    "120": {
+      "day": "120",
+      "date": "01.12.2026",
+      "gunduz": {
+        "employees": 10,
+        "hours": 12,
+        "extruders": [],
+        "levha": []
+      },
+      "gece": {
+        "employees": 10,
+        "hours": 12,
+        "extruders": [],
+        "levha": []
+      },
+      "downtimes": []
+    }
+  }
+}

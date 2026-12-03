@@ -687,11 +687,11 @@
             "hat": "105",
             "product": "SEREN",
             "length": 2.2,
-            "speed": 1.26,
+            "speed": 0.82,
             "heads": 2.0,
             "hours": 12.0,
             "prod_kg": 886.0,
-            "fire_kg": 2767.54,
+            "fire_kg": 1491.7,
             "qty": 200,
             "sets": 57.1
           },

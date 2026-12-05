@@ -5584,7 +5584,7 @@ def export_daily_pdf(date: Optional[str] = None):
                 elif "levha" in raw_p_lower:
                     takim_ratio = 2.0
                 else:
-                    for p_item in db_data.get("products", []):
+                    for p_item in data.get("products", []):
                         if p_item.get("name", "").strip().lower() == raw_p_lower:
                             r = float(p_item.get("door_ratio") or 0)
                             if r > 0:

@@ -2204,6 +2204,15 @@
           "down_reason": "Elektrik / Elektronik Arıza",
           "down_min": 180.0,
           "desc": "Traktör (çekici) alt palette elektrik arızasından dolayı motoru çalışmadığı için işlevini yerine getirmedi."
+        },
+        {
+          "shift": "Gece",
+          "hat": "GENEL",
+          "fire_reason": "ELEKTRİK DALGALANMASI",
+          "fire_kg": 600.0,
+          "down_reason": "Elektrik / Enerji Kesintisi",
+          "down_min": 0.0,
+          "desc": "Elektrik dalgalanmasından dolayı hatlar koptu."
         }
       ],
       "kirim": [

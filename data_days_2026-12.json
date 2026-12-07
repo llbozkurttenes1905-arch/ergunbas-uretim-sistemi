@@ -2709,17 +2709,17 @@
           "hat": "Kırım 1",
           "gunduz": 0,
           "gece": 0,
-          "status": "normal"
+          "status": "personel_yok"
         },
         {
           "hat": "Kırım 2",
           "gunduz": 0,
           "gece": 0,
-          "status": "normal"
+          "status": "personel_yok"
         },
         {
           "hat": "Kırım 3",
-          "gunduz": 0,
+          "gunduz": 4106,
           "gece": 0,
           "status": "normal"
         },
@@ -2727,50 +2727,71 @@
           "hat": "Kırım 4",
           "gunduz": 0,
           "gece": 0,
-          "status": "normal"
+          "status": "personel_yok"
         }
       ],
       "mikronize": [
         {
           "hat": "Mikronize 1",
-          "gunduz": 0,
-          "gece": 0,
+          "gunduz": 2026,
+          "gece": 3909,
           "status": "normal"
         },
         {
           "hat": "Mikronize 2",
-          "gunduz": 0,
-          "gece": 0,
+          "gunduz": 1680,
+          "gece": 3202,
           "status": "normal"
         },
         {
           "hat": "Mikronize 3",
-          "gunduz": 0,
-          "gece": 0,
+          "gunduz": 1211,
+          "gece": 2166,
           "status": "normal"
         },
         {
           "hat": "Mikronize 4",
-          "gunduz": 0,
+          "gunduz": 433,
           "gece": 0,
           "status": "normal"
         },
         {
           "hat": "Mikronize 5",
           "gunduz": 0,
-          "gece": 0,
+          "gece": 1736,
           "status": "normal"
         },
         {
           "hat": "Mikronize 6",
-          "gunduz": 0,
-          "gece": 0,
+          "gunduz": 715,
+          "gece": 1905,
           "status": "normal"
         }
       ],
-      "mixer": [],
-      "mixer_emp_gunduz": 0,
-      "mixer_emp_gece": 0
+      "mixer": [
+        {
+          "makine": "Mixer 1",
+          "recipe": "SEREN(FENOL2)",
+          "batch_kg": 298.75,
+          "gunduz_sarj": 12,
+          "gece_sarj": 0,
+          "gunduz_kg": 3585,
+          "gece_kg": 0,
+          "toplam_kg": 3585
+        },
+        {
+          "makine": "Mixer 1",
+          "recipe": "KASA-PERVAZ(FENOL 2)",
+          "batch_kg": 266.4,
+          "gunduz_sarj": 20,
+          "gece_sarj": 0,
+          "gunduz_kg": 5328,
+          "gece_kg": 0,
+          "toplam_kg": 5328
+        }
+      ],
+      "mixer_emp_gunduz": 11,
+      "mixer_emp_gece": 3
     }
   }
 }

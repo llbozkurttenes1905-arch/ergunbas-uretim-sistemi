@@ -1535,15 +1535,15 @@
     {
       "id": "rec_levha_fenol_12",
       "name": "LEVHA(FENOL)",
-      "batch_kg": 285.0,
+      "batch_kg": 260.0,
       "ingredients": [
         {
           "material": "PVC RESİN (SHINTECH)",
-          "kg": 125.0
+          "kg": 100.0
         },
         {
           "material": "KALSİT 1K(Calsıum Carbonat) NİĞTAŞ",
-          "kg": 150.0
+          "kg": 125.0
         },
         {
           "material": "LRF 8194",
@@ -1568,6 +1568,14 @@
         {
           "material": "CARBON BLACK",
           "kg": 0.1
+        },
+        {
+          "material": "PE WAX",
+          "kg": 0.5
+        },
+        {
+          "material": "GERİ DÖNÜŞÜM",
+          "kg": 25.0
         }
       ]
     },

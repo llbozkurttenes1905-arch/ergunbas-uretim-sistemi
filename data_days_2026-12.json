@@ -2230,13 +2230,13 @@
         },
         {
           "hat": "Kırım 3",
-          "gunduz": 0,
+          "gunduz": 4255,
           "gece": 0,
           "status": "normal"
         },
         {
           "hat": "Kırım 4",
-          "gunduz": 0,
+          "gunduz": 2100,
           "gece": 0,
           "status": "normal"
         }
@@ -2244,44 +2244,95 @@
       "mikronize": [
         {
           "hat": "Mikronize 1",
-          "gunduz": 0,
-          "gece": 0,
+          "gunduz": 2853,
+          "gece": 3180,
           "status": "normal"
         },
         {
           "hat": "Mikronize 2",
-          "gunduz": 0,
-          "gece": 0,
+          "gunduz": 2155,
+          "gece": 2076,
           "status": "normal"
         },
         {
           "hat": "Mikronize 3",
-          "gunduz": 0,
-          "gece": 0,
+          "gunduz": 1098,
+          "gece": 1722,
           "status": "normal"
         },
         {
           "hat": "Mikronize 4",
-          "gunduz": 0,
-          "gece": 0,
+          "gunduz": 1923,
+          "gece": 1305,
           "status": "normal"
         },
         {
           "hat": "Mikronize 5",
           "gunduz": 0,
           "gece": 0,
-          "status": "normal"
+          "status": "arizali"
         },
         {
           "hat": "Mikronize 6",
-          "gunduz": 0,
-          "gece": 0,
+          "gunduz": 1211,
+          "gece": 1181,
           "status": "normal"
         }
       ],
-      "mixer": [],
-      "mixer_emp_gunduz": 0,
-      "mixer_emp_gece": 0
+      "mixer": [
+        {
+          "makine": "Mixer 1",
+          "recipe": "Deck Kahverengi",
+          "batch_kg": 242.7,
+          "gunduz_sarj": 10,
+          "gece_sarj": 0,
+          "gunduz_kg": 2427,
+          "gece_kg": 0,
+          "toplam_kg": 2427
+        },
+        {
+          "makine": "Mixer 1",
+          "recipe": "SEREN(FENOL2)",
+          "batch_kg": 298.75,
+          "gunduz_sarj": 9,
+          "gece_sarj": 0,
+          "gunduz_kg": 2688.75,
+          "gece_kg": 0,
+          "toplam_kg": 2688.75
+        },
+        {
+          "makine": "Mixer 1",
+          "recipe": "KASA-PERVAZ(FENOL 2)",
+          "batch_kg": 266.4,
+          "gunduz_sarj": 19,
+          "gece_sarj": 0,
+          "gunduz_kg": 5061.599999999999,
+          "gece_kg": 0,
+          "toplam_kg": 5061.599999999999
+        },
+        {
+          "makine": "Mixer 2",
+          "recipe": "Levha Renkli (ÇAPAK)",
+          "batch_kg": 334.3,
+          "gunduz_sarj": 18,
+          "gece_sarj": 0,
+          "gunduz_kg": 6017.400000000001,
+          "gece_kg": 0,
+          "toplam_kg": 6017.400000000001
+        },
+        {
+          "makine": "Mixer 2",
+          "recipe": "LEVHA(FENOL)",
+          "batch_kg": 285,
+          "gunduz_sarj": 8,
+          "gece_sarj": 0,
+          "gunduz_kg": 2280,
+          "gece_kg": 0,
+          "toplam_kg": 2280
+        }
+      ],
+      "mixer_emp_gunduz": 12,
+      "mixer_emp_gece": 2
     },
     "125": {
       "day": "125",

@@ -55,6 +55,13 @@
       "password": "Erdoor1234!",
       "role": "viewer",
       "name": "MİSAFİR KULLANICI"
+    },
+    {
+      "id": "u13_MUH",
+      "username": "MUHASEBE",
+      "password": "muhasebe1234",
+      "role": "viewer",
+      "name": "misafir kullanıcı"
     }
   ]
 }

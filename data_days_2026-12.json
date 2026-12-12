@@ -4931,19 +4931,19 @@
       "kirim": [
         {
           "hat": "Kırım 1",
-          "gunduz": 0,
+          "gunduz": 4606,
           "gece": 0,
           "status": "normal"
         },
         {
           "hat": "Kırım 2",
-          "gunduz": 0,
+          "gunduz": 2804,
           "gece": 0,
           "status": "normal"
         },
         {
           "hat": "Kırım 3",
-          "gunduz": 0,
+          "gunduz": 6877,
           "gece": 0,
           "status": "normal"
         },
@@ -4951,50 +4951,81 @@
           "hat": "Kırım 4",
           "gunduz": 0,
           "gece": 0,
-          "status": "normal"
+          "status": "arizali"
         }
       ],
       "mikronize": [
         {
           "hat": "Mikronize 1",
-          "gunduz": 0,
-          "gece": 0,
+          "gunduz": 3603,
+          "gece": 4290,
           "status": "normal"
         },
         {
           "hat": "Mikronize 2",
-          "gunduz": 0,
-          "gece": 0,
+          "gunduz": 1953,
+          "gece": 2110,
           "status": "normal"
         },
         {
           "hat": "Mikronize 3",
-          "gunduz": 0,
-          "gece": 0,
+          "gunduz": 1553,
+          "gece": 2180,
           "status": "normal"
         },
         {
           "hat": "Mikronize 4",
-          "gunduz": 0,
-          "gece": 0,
+          "gunduz": 487,
+          "gece": 1383,
           "status": "normal"
         },
         {
           "hat": "Mikronize 5",
-          "gunduz": 0,
-          "gece": 0,
+          "gunduz": 1172,
+          "gece": 1330,
           "status": "normal"
         },
         {
           "hat": "Mikronize 6",
-          "gunduz": 0,
-          "gece": 0,
+          "gunduz": 1325,
+          "gece": 1400,
           "status": "normal"
         }
       ],
-      "mixer": [],
-      "mixer_emp_gunduz": 0,
-      "mixer_emp_gece": 0
+      "mixer": [
+        {
+          "makine": "Mixer 1",
+          "recipe": "ANTİPAK",
+          "batch_kg": 260,
+          "gunduz_sarj": 3,
+          "gece_sarj": 0,
+          "gunduz_kg": 780,
+          "gece_kg": 0,
+          "toplam_kg": 780
+        },
+        {
+          "makine": "Mixer 1",
+          "recipe": "SEREN(FENOL2)",
+          "batch_kg": 298.75,
+          "gunduz_sarj": 14,
+          "gece_sarj": 0,
+          "gunduz_kg": 4182.5,
+          "gece_kg": 0,
+          "toplam_kg": 4182.5
+        },
+        {
+          "makine": "Mixer 1",
+          "recipe": "KASA-PERVAZ(FENOL 2)",
+          "batch_kg": 266.4,
+          "gunduz_sarj": 17,
+          "gece_sarj": 0,
+          "gunduz_kg": 4528.799999999999,
+          "gece_kg": 0,
+          "toplam_kg": 4528.799999999999
+        }
+      ],
+      "mixer_emp_gunduz": 12,
+      "mixer_emp_gece": 2
     }
   }
 }

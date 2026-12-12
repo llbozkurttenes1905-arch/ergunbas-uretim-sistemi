@@ -4555,18 +4555,382 @@
       "day": "130",
       "date": "11.12.2026",
       "gunduz": {
-        "employees": 10,
-        "hours": 12,
-        "extruders": [],
-        "levha": []
+        "employees": 12,
+        "hours": 12.0,
+        "operator": "Hasan ÇAKIR",
+        "extruders": [
+          {
+            "row": 0,
+            "hat": "101",
+            "product": "",
+            "length": 0.0,
+            "speed": 0.0,
+            "heads": 1.0,
+            "hours": 0.0,
+            "prod_kg": 0.0,
+            "fire_kg": 0.0,
+            "qty": 0,
+            "sets": 0
+          },
+          {
+            "row": 0,
+            "hat": "102",
+            "product": "SHP100-150x21-KAH",
+            "length": 3.0,
+            "speed": 0.44,
+            "heads": 1.0,
+            "hours": 12.0,
+            "prod_kg": 523.0,
+            "fire_kg": 83.91,
+            "qty": 91,
+            "sets": 0
+          },
+          {
+            "row": 0,
+            "hat": "103",
+            "product": "50X80 PERVAZ",
+            "length": 2.5,
+            "speed": 0.8,
+            "heads": 2.0,
+            "hours": 12.0,
+            "prod_kg": 749.0,
+            "fire_kg": 103.2,
+            "qty": 405,
+            "sets": 81.0
+          },
+          {
+            "row": 0,
+            "hat": "104",
+            "product": "SEREN",
+            "length": 2.1,
+            "speed": 0.0,
+            "heads": 2.0,
+            "hours": 0.0,
+            "prod_kg": 0.0,
+            "fire_kg": 0.0,
+            "qty": 0,
+            "sets": 0.0
+          },
+          {
+            "row": 0,
+            "hat": "105",
+            "product": "SEREN(39mm)",
+            "length": 2.1,
+            "speed": 0.61,
+            "heads": 1.0,
+            "hours": 12.0,
+            "prod_kg": 1089.0,
+            "fire_kg": 0.0,
+            "qty": 286,
+            "sets": 81.7
+          },
+          {
+            "row": 0,
+            "hat": "106",
+            "product": "140 mm KASA",
+            "length": 2.45,
+            "speed": 0.0,
+            "heads": 1.0,
+            "hours": 0.0,
+            "prod_kg": 0.0,
+            "fire_kg": 0.0,
+            "qty": 0,
+            "sets": 0.0
+          },
+          {
+            "row": 0,
+            "hat": "107",
+            "product": "100 mm KASA",
+            "length": 2.15,
+            "speed": 1.14,
+            "heads": 1.0,
+            "hours": 10.0,
+            "prod_kg": 148.0,
+            "fire_kg": 1159.91,
+            "qty": 36,
+            "sets": 14.4
+          },
+          {
+            "row": 0,
+            "hat": "108",
+            "product": "200 mm KASA",
+            "length": 2.15,
+            "speed": 0.65,
+            "heads": 1.0,
+            "hours": 12.0,
+            "prod_kg": 1128.0,
+            "fire_kg": 406.6,
+            "qty": 160,
+            "sets": 64.0
+          },
+          {
+            "row": 0,
+            "hat": "109",
+            "product": "50X80 PERVAZ",
+            "length": 2.2,
+            "speed": 0.95,
+            "heads": 2.0,
+            "hours": 12.0,
+            "prod_kg": 488.0,
+            "fire_kg": 475.32,
+            "qty": 315,
+            "sets": 63.0
+          }
+        ],
+        "levha": [
+          {
+            "row": 0,
+            "hat": "201",
+            "color": "SONOMO",
+            "width": 75.0,
+            "length": 210.0,
+            "m2_one": 1.575,
+            "qty": 230,
+            "total_m2": 362.25,
+            "width_fire_cm": 0,
+            "dead_fire_m2": 159.39,
+            "dead_fire_kg": 390.51,
+            "total_kg": 887.51,
+            "sets": 115.0,
+            "kg_per_m2": 2.45,
+            "kalip_cikis_eni": 108.0,
+            "hours": 6.0,
+            "en_firesi_cm": 33.0
+          },
+          {
+            "row": 0,
+            "hat": "201",
+            "color": "DIŞBUDAK",
+            "width": 94.0,
+            "length": 200.0,
+            "m2_one": 1.88,
+            "qty": 160,
+            "total_m2": 300.8,
+            "width_fire_cm": 0,
+            "dead_fire_m2": 44.8,
+            "dead_fire_kg": 109.76,
+            "total_kg": 736.96,
+            "sets": 80.0,
+            "kg_per_m2": 2.45,
+            "kalip_cikis_eni": 108.0,
+            "hours": 4.0,
+            "en_firesi_cm": 14.0
+          }
+        ]
       },
       "gece": {
-        "employees": 10,
-        "hours": 12,
-        "extruders": [],
-        "levha": []
+        "employees": 7,
+        "hours": 12.0,
+        "operator": "Aykut YALÇIN",
+        "extruders": [
+          {
+            "row": 0,
+            "hat": "101",
+            "product": "",
+            "length": 0.0,
+            "speed": 0.0,
+            "heads": 1.0,
+            "hours": 0.0,
+            "prod_kg": 0.0,
+            "fire_kg": 0.0,
+            "qty": 0,
+            "sets": 0
+          },
+          {
+            "row": 0,
+            "hat": "102",
+            "product": "SHP100-150x21-KAH",
+            "length": 3.0,
+            "speed": 0.46,
+            "heads": 1.0,
+            "hours": 12.0,
+            "prod_kg": 649.0,
+            "fire_kg": 33.38,
+            "qty": 105,
+            "sets": 0
+          },
+          {
+            "row": 0,
+            "hat": "103",
+            "product": "50X80 PERVAZ",
+            "length": 2.5,
+            "speed": 0.85,
+            "heads": 2.0,
+            "hours": 12.0,
+            "prod_kg": 585.0,
+            "fire_kg": 369.72,
+            "qty": 300,
+            "sets": 60.0
+          },
+          {
+            "row": 0,
+            "hat": "104",
+            "product": "SEREN",
+            "length": 2.1,
+            "speed": 0.55,
+            "heads": 2.0,
+            "hours": 6.0,
+            "prod_kg": 212.0,
+            "fire_kg": 454.29,
+            "qty": 60,
+            "sets": 17.1
+          },
+          {
+            "row": 0,
+            "hat": "105",
+            "product": "SEREN(39mm)",
+            "length": 2.1,
+            "speed": 1.27,
+            "heads": 1.0,
+            "hours": 12.0,
+            "prod_kg": 1596.0,
+            "fire_kg": 141.36,
+            "qty": 400,
+            "sets": 114.3
+          },
+          {
+            "row": 0,
+            "hat": "106",
+            "product": "140 mm KASA",
+            "length": 2.45,
+            "speed": 0.55,
+            "heads": 1.0,
+            "hours": 8.0,
+            "prod_kg": 273.0,
+            "fire_kg": 380.71,
+            "qty": 45,
+            "sets": 18.0
+          },
+          {
+            "row": 0,
+            "hat": "107",
+            "product": "100 mm KASA",
+            "length": 2.15,
+            "speed": 1.05,
+            "heads": 1.0,
+            "hours": 8.0,
+            "prod_kg": 284.0,
+            "fire_kg": 667.07,
+            "qty": 70,
+            "sets": 28.0
+          },
+          {
+            "row": 0,
+            "hat": "108",
+            "product": "200 mm KASA",
+            "length": 2.45,
+            "speed": 0.7,
+            "heads": 1.0,
+            "hours": 12.0,
+            "prod_kg": 1222.0,
+            "fire_kg": 349.14,
+            "qty": 160,
+            "sets": 64.0
+          },
+          {
+            "row": 0,
+            "hat": "109",
+            "product": "50X80 PERVAZ",
+            "length": 2.2,
+            "speed": 1.11,
+            "heads": 2.0,
+            "hours": 12.0,
+            "prod_kg": 526.0,
+            "fire_kg": 535.56,
+            "qty": 360,
+            "sets": 72.0
+          }
+        ],
+        "levha": [
+          {
+            "row": 0,
+            "hat": "201",
+            "color": "",
+            "width": 93.0,
+            "length": 208.0,
+            "m2_one": 1.9344,
+            "qty": 0,
+            "total_m2": 0.0,
+            "width_fire_cm": 0,
+            "dead_fire_m2": 0.0,
+            "dead_fire_kg": 0.0,
+            "total_kg": 0.0,
+            "sets": 0.0,
+            "kg_per_m2": 2.45,
+            "kalip_cikis_eni": 108.0,
+            "hours": 0.0,
+            "en_firesi_cm": 15.0
+          }
+        ]
       },
-      "downtimes": []
+      "downtimes": [],
+      "kirim": [
+        {
+          "hat": "Kırım 1",
+          "gunduz": 0,
+          "gece": 0,
+          "status": "normal"
+        },
+        {
+          "hat": "Kırım 2",
+          "gunduz": 0,
+          "gece": 0,
+          "status": "normal"
+        },
+        {
+          "hat": "Kırım 3",
+          "gunduz": 0,
+          "gece": 0,
+          "status": "normal"
+        },
+        {
+          "hat": "Kırım 4",
+          "gunduz": 0,
+          "gece": 0,
+          "status": "normal"
+        }
+      ],
+      "mikronize": [
+        {
+          "hat": "Mikronize 1",
+          "gunduz": 0,
+          "gece": 0,
+          "status": "normal"
+        },
+        {
+          "hat": "Mikronize 2",
+          "gunduz": 0,
+          "gece": 0,
+          "status": "normal"
+        },
+        {
+          "hat": "Mikronize 3",
+          "gunduz": 0,
+          "gece": 0,
+          "status": "normal"
+        },
+        {
+          "hat": "Mikronize 4",
+          "gunduz": 0,
+          "gece": 0,
+          "status": "normal"
+        },
+        {
+          "hat": "Mikronize 5",
+          "gunduz": 0,
+          "gece": 0,
+          "status": "normal"
+        },
+        {
+          "hat": "Mikronize 6",
+          "gunduz": 0,
+          "gece": 0,
+          "status": "normal"
+        }
+      ],
+      "mixer": [],
+      "mixer_emp_gunduz": 0,
+      "mixer_emp_gece": 0
     }
   }
 }
